@@ -37,3 +37,6 @@ sequenceDiagram
     server-->>browser: [{ "content": "hello", "date": "Sat, 19 Dec 2026 01:31:34 GMT" }, ... ]
     deactivate server
 
+    Note right of browser: after adding the note client sends request and gets (note, new note, main CSS, main, data)  
+    
+
