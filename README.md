@@ -35,5 +35,3 @@ sequenceDiagram
     server-->>browser: [{ "content": "hello", "date": "Sat, 19 Dec 2026 01:31:34 GMT" }, ... ]
     deactivate server
 
-    Note right of browser The browser executes the callback function that renders the notes,and the browser again requests all the files from the server
-```mermaid
