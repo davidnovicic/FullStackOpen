@@ -30,6 +30,8 @@ sequenceDiagram
     server-->>browser: server return 302 Found and creates a new note file
     deactivate server
 
+    Note right of browser: 302 Found is returned with new note file because of redirect
+
     browser->>server: GET https://studies.cs.helsinki.fi/exampleapp/data.json
     activate server
     server-->>browser: [{ "content": "hello", "date": "Sat, 19 Dec 2026 01:31:34 GMT" }, ... ]
