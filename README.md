@@ -30,8 +30,6 @@ sequenceDiagram
     server-->>browser: 302 Found
     deactivate server
 
-    Note The code is 302 because of redirect to new_note
-
     browser->>server: GET https://studies.cs.helsinki.fi/exampleapp/data.json
     activate server
     server-->>browser: [{ "content": "hello", "date": "Sat, 19 Dec 2026 01:31:34 GMT" }, ... ]
